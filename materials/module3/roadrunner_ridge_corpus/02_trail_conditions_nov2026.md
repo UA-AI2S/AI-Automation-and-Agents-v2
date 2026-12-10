@@ -2,7 +2,7 @@
 
 Report date: November 22, 2026
 Next update: December 6, 2026
-Prepared by: Ranger Dana Okafor
+Prepared by: Ranger Wren Okafor
 
 ## Summary
 
